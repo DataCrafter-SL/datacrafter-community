@@ -6,6 +6,8 @@ and submit a showcase entry. It also states the rules every contribution follows
 **New to GitHub?** [Your first contribution, step by step](https://www.datacrafter.net/contribute.html) says what to click, in
 order, with no GitHub knowledge needed.
 
+Be respectful. The maintainer may remove posts or block accounts that aren't.
+
 ## Welcome, and credited
 
 This repository is where bug reports, enhancement ideas, concepts, specification changes and
