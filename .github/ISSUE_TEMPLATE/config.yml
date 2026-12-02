@@ -1,8 +1,17 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Ask a question
     url: https://github.com/DataCrafter-SL/datacrafter-community/discussions/categories/q-a
     about: Questions go to Discussions, in Q&A.
+  - name: Propose an idea or a concept
+    url: https://github.com/DataCrafter-SL/datacrafter-community/discussions/categories/ideas
+    about: A bigger idea, or a concept to discuss before it becomes a request. Discussions, in Ideas.
+  - name: Show what you built
+    url: https://github.com/DataCrafter-SL/datacrafter-community/discussions/categories/show-and-tell
+    about: Screenshots or clips of your work. Discussions, in Show and tell.
   - name: Report a security problem
     url: https://github.com/DataCrafter-SL/datacrafter-community/security/advisories/new
     about: Report it privately, never in an Issue. Issues are public.
+  - name: Download DataCrafter
+    url: https://www.datacrafter.net/download.html
+    about: The latest release and how to install it.

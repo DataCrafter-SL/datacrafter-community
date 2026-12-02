@@ -17,14 +17,14 @@ body:
     id: version
     attributes:
       label: DataCrafter version
-      description: For example 0.88.0. The desktop client shows it in Help > About, and the web client in the account menu.
+      description: For example 0.99.2. Help > About DataCrafter shows it. If you opened this form from Help > Provide Feedback, it is filled in already.
     validations:
       required: true
   - type: input
     id: where
     attributes:
       label: Where
-      description: Desktop client, web client, Excel add-in, or the server. Add your operating system and browser if they matter.
+      description: Web client, Excel add-in, or the server. Add your operating system and browser if they matter.
     validations:
       required: true
   - type: textarea
