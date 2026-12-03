@@ -23,7 +23,7 @@ media:
     alt: The Month-end sales report after its run. It wrote 8 rows to a CSV file, ready to download or print.
 ---
 Harbour Street Bakery is a made-up business with two shops. Its September close runs end
-to end in DataCrafter: two data sources, a data model that joins them, an aggregation, a
+to end in DataCrafter: two Data Tables, a Data Model that joins them, an aggregation, a
 report, and a Workflow that runs the aggregation and then the report. The Scheduler runs
 the Workflow at 6 am on the first of each month, so the pack is waiting when the team
 arrives.

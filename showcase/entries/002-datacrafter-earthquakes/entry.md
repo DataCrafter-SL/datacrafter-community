@@ -10,7 +10,7 @@ media:
   - file: 02-schedule.png
     alt: "The Scheduler. The Collect earthquakes daily Schedule is armed and runs the Workflow at 11 am each day, Queensland time. Its fire on 4 November succeeded."
   - file: 03-instances-by-day.png
-    alt: The Earthquakes data source's instances, one per day from 3 October to 3 November 2026, each READY.
+    alt: The Earthquakes Data Table's instances, one per day from 3 October to 3 November 2026, each READY.
   - file: 04-report.png
     alt: "The report for 3 November: earthquakes per day by magnitude band for the last 30 days, 5 October to 3 November, with the 30-day totals at the foot: 1,973 in all, the largest magnitude 7.7."
 ---
