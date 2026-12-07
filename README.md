@@ -60,6 +60,8 @@ README.md                       this file
 CONTRIBUTING.md                 how to report, propose and submit; the rules
 MEMBERS.md                      the ledger: one row per Data Crafter
 SECURITY.md                     where security reports go
+AGENTS.md                       notes for a coding agent that helps a contributor
+CLAUDE.md                       one line that points Claude Code at AGENTS.md
 LICENSE                         the contribution licence for words and pictures; MIT for site/build.py
 .github/ISSUE_TEMPLATE/         the bug report and enhancement idea forms
 .github/DISCUSSION_TEMPLATE/    the Show and tell and Ideas forms
